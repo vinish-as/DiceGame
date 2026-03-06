@@ -1,0 +1,168 @@
+# 🎲 Dice Rolling Game - Git Ignore File
+# This file tells Git which files to ignore when uploading to GitHub
+
+# ======================
+# GAME DATA FILES
+# ======================
+# Don't upload user data and game history
+players.txt
+match_history.txt
+scores.txt
+leaderboard.txt
+game_data.json
+*.log
+
+# ======================
+# PYTHON CACHE FILES
+# ======================
+# Python bytecode and cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ======================
+# VIRTUAL ENVIRONMENT
+# ======================
+# Don't upload virtual environment
+venv/
+env/
+ENV/
+myenv/
+env.bak/
+venv.bak/
+virtualenv/
+.virtualenv/
+.venv/
+
+# ======================
+# IDE CONFIGURATION FILES
+# ======================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.project
+.pydevproject
+.settings/
+
+# NetBeans
+nbproject/
+.nb-gradle/
+
+# ======================
+# OS GENERATED FILES
+# ======================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ======================
+# JUPYTER NOTEBOOKS
+# ======================
+.ipynb_checkpoints/
+*.ipynb
+
+# ======================
+# TESTING AND COVERAGE
+# ======================
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ======================
+# DATABASES
+# ======================
+*.db
+*.sqlite
+*.sqlite3
+
+# ======================
+# ENVIRONMENT VARIABLES
+# ======================
+# Don't upload sensitive information
+.env
+.env.local
+.env.*.local
+.flaskenv
+*.env
+
+# ======================
+# PACKAGE LOCK FILES
+# ======================
+# These are for Python packages
+Pipfile.lock
+poetry.lock
+
+# ======================
+# BACKUP FILES
+# ======================
+*.bak
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+
+# ======================
+# PROJECT SPECIFIC
+# ======================
+# Add any project-specific files to ignore
+game_saves/
+screenshots/
+backup/
+old_versions/
+
+# ======================
+# IMPORTANT NOTES
+# ======================
+# The following files SHOULD be included in Git:
+# - main.py (source code)
+# - README.md (documentation)
+# - requirements.txt (if you have dependencies)
+# - LICENSE (if you add one)
+# - .gitignore (this file)
+
+# The following files should NOT be included:
+# - players.txt (contains user data)
+# - match_history.txt (contains game history)
+# - Any file with personal/sensitive data
